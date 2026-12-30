@@ -1,17 +1,14 @@
-### Olá! Eu sou o Vitor👋
-[![Linked](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-felipe-barbieri-de-lemes-715a03256/)
+<h1 align="center">Vítor Felipe Barbieri de Lemes</h1><p align="center">
+  <strong>Game Designer &amp; Gameplay Programmer</strong><br>
+  Brazil &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/vitor-felipe-barbieri-de-lemes-715a03256/">LinkedIn</a>
+</p><p align="center">
+  <code>Unity 6</code> &nbsp; <code>C#</code> &nbsp; <code>Blender</code> &nbsp; <code>Git</code>
+</p>Current work
+I design levels and build gameplay systems for a co-op construction game. I like turning everyday tasks into puzzles for two players. Sometimes all it takes is a long wall panel and a tight corner.
 
-![Vitor GitHub stats](https://github-readme-stats.vercel.app/api?username=vitorfbl&show_icons=true&theme=transparent)
+I’m also designing Unity Visual Inspector, an open-source tool for testing camera visibility and character interactions in Play Mode.
+Education
+Technical Diploma in Digital Game Programming
+Faculdade Senac Blumenau · Santa Catarina, Brazil · 2023
 
-
-
-## Tecnologias que utilizo no meu dia a dia
-
-<div style="display: inline_block">
-  <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img align="center" alt="js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img align="center" alt="c#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-</div><br/>
-
-Desenvolvendo minhas habilidades em tecnologia e desenvolvimento web, como estudante de programação de jogos digitais, busco criar soluções inovadoras e impactantes, sejam elas em jogos ou em outros campos.
+Core coursework   Game Design · Level Design · Game Programming · Marketing
