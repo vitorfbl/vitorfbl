@@ -3,7 +3,7 @@
 
 <p align="center">
   <strong>Independent Game Developer</strong><br />
-  Game Design · Gameplay Programming · Level Design<br />
+  Game Design · Programming · Art & Animation<br />
   🇧🇷 Brazil
 </p>
 
@@ -15,26 +15,32 @@
 
 ## 🎮 About Me
 
-Indie game developer with a technical background in Digital Game Programming, focused on creating original games, engaging mechanics and memorable player experiences.
+Indie game developer with a multidisciplinary background in game production, from concept and programming to art, animation, marketing and publishing.
 
 ## 🕹️ Current Projects
 
-**Concrete Chaos** — An independent co-op construction party game combining chaotic gameplay, physics-based interactions and storytelling. Currently in development with Unity 6.
+- **Concrete Chaos** — An independent co-op construction party game combining chaotic gameplay, physics-based mechanics and storytelling.
+- **Unity Visual Inspector** — An open-source tool for visual validation and gameplay debugging.
 
-**Unity Visual Inspector** — An open-source tool for camera visibility analysis and gameplay validation, currently in development.
+## 🛠️ Tools & Technologies
 
-## 🛠️ Tech Stack
-
-![Unity](https://img.shields.io/badge/Unity_6-111111?style=for-the-badge&logo=unity)
-![C#](https://img.shields.io/badge/C%23-7335C5?style=for-the-badge)
-![Blender](https://img.shields.io/badge/Blender-D96515?style=for-the-badge&logo=blender&logoColor=white)
-![Git](https://img.shields.io/badge/Git-D94034?style=for-the-badge&logo=git&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity_6-111111?style=flat-square&logo=unity)
+![C#](https://img.shields.io/badge/C%23-7335C5?style=flat-square)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-001E36?style=flat-square&logo=adobephotoshop)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## 🎓 Education
 
 **Technical Diploma in Digital Game Programming**  
-Senac Blumenau · 2021–2023
+Senac Blumenau · 2021–2023 · 3,600 hours
 
-3,600 hours of integrated education, including 1,055 hours of technical game development and integration projects.
-
-**Core competencies:** Game Design, Gameplay Programming, Level Design, Multiplayer Programming, PC & Mobile Development, 3D Fundamentals, Multimedia Integration, Storytelling and Game Publishing.
+- Game Design & Level Design
+- Gameplay & Multiplayer Programming
+- PC & Mobile Game Development
+- 3D Modeling & Animation
+- Digital Art & Image Editing
+- Multimedia Production & Integration
+- Storytelling & Gamification
+- Marketing & Entrepreneurship
+- Game Production & Publishing
